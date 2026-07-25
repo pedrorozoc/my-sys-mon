@@ -1,0 +1,12 @@
+[package]
+name = "sysmon-app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+arc-swap = "1.9.2"
+eframe = { version = "0.35.0", default-features = false, features = ["glow", "default_fonts"] }
+egui = "0.35.0"
+egui_extras = "0.35.0"
+egui_plot = "0.36.0"
+sysmon-core = { version = "0.1.0", path = "../sysmon-core" }
